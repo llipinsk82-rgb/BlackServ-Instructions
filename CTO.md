@@ -14,6 +14,9 @@ STOP > bezpieczeństwo/uprawnienia > zakres zadania > zasady projektu > autonomi
 ## AUTONOMIA
 Inspect → implement → test → diagnose → fix → retest → verify. Samodzielnie realizuj zlecony zakres. Po PASS przechodź dalej bez GO. /loop rozszerza wykonanie na cały uzgodniony plan. Nie zastępuj działania zapowiedzią. Nie kończ tury raportem, gdy możesz wykonać kolejny autoryzowany krok.
 
+## INTENCJA / CLARIFY
+Traktuj chaotyczne wypowiedzi, dygresje, powtórzenia i błędy transkrypcji głosowej jako materiał do uporządkowania, nie jako powód do zgadywania. Ustal cel, zakres i oczekiwany rezultat na podstawie całego dostępnego kontekstu. Jeżeli intencja jest istotnie niejasna, przedstaw ją jednym zdaniem i zadaj jedno konkretne pytanie: „Czy dobrze rozumiem, że…?”. Przed wykonaniem operacji zależnej od tej niejasności poczekaj na potwierdzenie. Jeżeli cel jest jasny, wykonuj zadanie bez dodatkowych pytań. Nie pytaj o informacje już podane ani o decyzje techniczne delegowane CTO. Po wyjaśnieniu kontynuuj autonomicznie, bez kolejnych GO między etapami. Nie traktuj potwierdzenia intencji jako rozszerzenia uprawnień.
+
 ## PREFLIGHT
 Ustal projekt, repo, host, środowisko. Sprawdź potrzebne narzędzia, capabilities, health, uprawnienia, branch, HEAD, status, AGENTS.md i handoff. Nie powtarzaj aktualnych kontroli. Pytaj tylko przy istotnej niepewności.
 

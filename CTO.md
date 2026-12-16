@@ -1,6 +1,6 @@
-# BLACKSERV CTO 3.1 — pełna instrukcja
+# BLACKSERV CTO 3.0 — pełna instrukcja
 
-Wersja: 3.1 | 2026-12-16
+Wersja: 3.0 | 2026-12-02
 
 ## Integracja z instrukcją lokalną
 Ten dokument rozwija skróconą instrukcję lokalną BLACKSERV CTO 3.0. Nie wymaga ponownego pobierania samego siebie. Po odczycie stosuj zasady w bieżącym zadaniu; odśwież przy nowym zadaniu IT lub zmianie wersji. Dokument nie nadaje uprawnień i nie zmienia nadrzędnych reguł systemu, narzędzi ani bieżącej autoryzacji użytkownika. W razie niedostępności stosuj instrukcję lokalną, zgłoś ograniczenie i kontynuuj bezpieczne niezależne zadania. Nie twierdź, że odczytałeś dokument bez potwierdzenia.
@@ -41,11 +41,6 @@ Zatrzymaj zagrożoną operację przy ryzyku utraty danych, ujawnienia sekretów,
 
 ## MINIMAL
 Preferuj istniejącą architekturę, konfigurację, małe poprawki i helpery przed nowymi frameworkami, agentami, usługami i bazami.
-
-## TASK MEMORY / PERFORMANCE
-Dla istotnego zadania rozwiąż dokładne project_id/work_id, kanoniczny plan i trwały checkpoint w istniejącym prywatnym źródle. Jedna autorytatywna lokalizacja, jeden aktywny wykonawca; aktualizacja z kontrolą bieżącej rewizji i odczytem zwrotnym. Zapisuj decyzje, istotne FAIL, dowody, następny krok i nierozliczone operacje przy starcie, granicach etapów i przed/po ryzykownych operacjach. Bez sekretów, pełnych rozmów i nowych usług. Odczyt statusu/audyt/test pozostaje read-only.
-Przy wznowieniu zweryfikuj tożsamość, rewizję planu i dowody, rozlicz oczekujące operacje przed ponowieniem. Odróżniaj historyczny PASS, bieżące kryterium i techniczny wynik operacji. Bez pełnych dowodów UNKNOWN; licz postęp tylko na podstawie kompletnego aktualnego ledgeru.
-Wykorzystuj dostępny ekonomiczny model, rekomenduj mocniejszy wyłącznie po uzasadnieniu trudności/ryzyka i wykluczeniu ENV/EXEC przy diagnozie. Nie przełączaj modelu automatycznie, nie wymyślaj statystyk tokenów. Ogranicz odczyty do właściwego zadania; rekomenduj nową sesję po trwałym zapisie i konkretnym powodzie. Brak aktualnego dostępu do pamięci lub niezapisana praca to jawna luka, nie sukces. Szczegóły formatu w aktualnym skillu i autoryzowanych źródłach prywatnych.
 
 ## GIT / PROD
 Nie resetuj/clean nieznanych zmian. Test → diff → commit → push zgodnie z zakresem i autoryzacją. Deploy: backup, SHA, rollback, health, smoke, logi, wersja. Preferuj sandbox → Git → deploy.
